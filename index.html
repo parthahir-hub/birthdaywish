@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday 🎉</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 50px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 22px;
+            margin: 20px;
+        }
+
+        .cake {
+            font-size: 80px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background-color: white;
+            color: #ff4b5c;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff4b5c;
+            color: white;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px white; }
+            to { text-shadow: 0 0 20px yellow; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="cake">🎂</div>
+        <h1>Happy Birthday, [Name]! 🎉</h1>
+        <p>May your day be filled with happiness, love, and lots of cake! 🎈</p>
+        <button onclick="showMessage()">Click for a Surprise 🎁</button>
+        <p id="message"></p>
+    </div>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message").innerHTML =
+            "✨ Wishing you success, joy, and endless smiles! ✨";
+        }
+    </script>
+
+</body>
+</html>
